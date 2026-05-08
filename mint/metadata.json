@@ -1,0 +1,19 @@
+{
+  "name": "Moha42 Mountain NFT",
+  "description": "A stylized mountain inspired by animated elemental worlds, featuring the number 42 carved into its face. Created for the TokenizeArt Web3 project.",
+  "image": "https://jade-payable-tahr-857.mypinata.cloud/ipfs/bafybeigkgvvfzr2tm62lbhioq2kcvzea3yg5u56pznbq7xail46jsbsm2u",
+  "attributes": [
+    {
+      "trait_type": "Theme",
+      "value": "Elemental Mountain"
+    },
+    {
+      "trait_type": "Style",
+      "value": "Animated Fantasy"
+    },
+    {
+      "trait_type": "Symbol",
+      "value": "42"
+    }
+  ]
+}
